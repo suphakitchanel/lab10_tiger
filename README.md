@@ -1,2 +1,2 @@
-# NAME:
-# STUDENT ID:
+# NAME:ศุภกฤต ตาสี
+# STUDENT ID:680610794
